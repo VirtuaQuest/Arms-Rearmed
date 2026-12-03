@@ -3,16 +3,6 @@
   "format": 1,
   "name": "ARMS Rearmed",
   "repo": "VirtuaQuest/Arms-Rearmed",
-  "min": "0.90.0-beta.36",
-  "requires": [
-    "start",
-    "setup",
-    "exit_codes",
-    "settings.ini",
-    "settings.choices",
-    "settings.slider",
-    "settings.groups"
-  ],
   "inputs": [
     {
       "id": "base",
@@ -68,8 +58,7 @@
       "--update={input:update}",
       "--keys={input:keys}"
     ],
-    "label": "Recompiling ARMS from your copy for your PC (about 10 minutes)",
-    "timeout": 5400
+    "label": "Recompiling ARMS from your copy for your PC (about 10 minutes)"
   },
   "start": {
     "program": [
